@@ -1,6 +1,6 @@
 cask "codex-touchbar-monitor" do
-  version "0.1.23"
-  sha256 "5049dfb3ca906bc9c90f47933353f47b0e3c6873f2d267a8541c5e8c1dce4da2"
+  version "0.1.24"
+  sha256 "3607d086d69e01ba37ad00e53f9a195e6b73a0f2d1407ffda794b3e3e84865a1"
 
   url "https://github.com/JokerNg/Codex-TouchBar-Monitor/releases/download/v#{version}/CodexTouchBarMonitor-#{version}.dmg"
   name "CodexTouchBarMonitor"
